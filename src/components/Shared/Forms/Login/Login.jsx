@@ -1,5 +1,5 @@
 import React from 'react'
-import { Form, Input, Checkbox, Button, Card } from 'antd';
+import { Form, Input, Button, Card } from 'antd';
 import { formItemLayout, tailFormItemLayout } from './style'
 import { Link } from 'react-router-dom'
 
@@ -23,7 +23,7 @@ const Login = () => {
                 }}
                 scrollToFirstError
             >
-                
+
                 <Form.Item
                     name="email"
                     label="E-mail"
@@ -59,18 +59,18 @@ const Login = () => {
                 >
                     <Input.Password />
                 </Form.Item>
-
-             
-               
-
-                
-               
+                <Form.Item>
+                    <Link to='ForgetPassword'>
+                        Forget Password :
+                    </Link>
+                </Form.Item>
                 <Form.Item {...tailFormItemLayout}>
                     <Button type="primary" htmlType="submit" onClick={onFinish()}>
-                        Register
+                        Login
                     </Button>
                 </Form.Item>
             </Form>
+            <Link to='/register'>Create Account</Link>
         </Card>
     );
 };
