@@ -55,6 +55,7 @@ const Articles = () => {
       loading(t)
     }
   }
+  const history = useHistory()
 
   return (
     <>
@@ -62,6 +63,14 @@ const Articles = () => {
         <div className={Styles['article-title-container']}>
           <h2>Articles</h2>
           <div className={Styles['article-title-container']}>
+            <Button
+              type="secondary"
+              onClick={() => {
+                history.push(`/app/myarticle`)
+              }}
+            >
+              My Articles
+            </Button>
             <Button type="primary" onClick={handleClick}>
               New Article
             </Button>
