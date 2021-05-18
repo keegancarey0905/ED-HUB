@@ -1,6 +1,6 @@
 import { Table, Tag, Space } from 'antd'
 
-const StudentGradeBook = ({ courseId }) => {
+const StudentGradeBook = ({ courseId, id }) => {
   const data = [
     {
       _id: '60a37a321603505219f483b9',
@@ -108,7 +108,7 @@ const StudentGradeBook = ({ courseId }) => {
 
   return (
     <div>
-      <div>The Student GradeBook:</div>
+      <div>{'The Student "'+id+'" GradeBook: "'+courseId+'"'}</div>
       <Table columns={columns} dataSource={data} />
     </div>
   )
