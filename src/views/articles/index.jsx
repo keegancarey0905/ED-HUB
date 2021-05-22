@@ -65,13 +65,23 @@ const Articles = () => {
           <div className={Styles['article-title-container']}>
             <Button
               type="secondary"
+              shape="round"
               onClick={() => {
                 history.push(`/app/myarticle`)
               }}
             >
               My Articles
             </Button>
-            <Button type="primary" onClick={handleClick}>
+            <Button
+              shape="round"
+              type="secondary"
+              onClick={() => {
+                history.push(`/app/myBookMarks`)
+              }}
+            >
+              My BookMarks
+            </Button>
+            <Button type="primary" shape="round" onClick={handleClick}>
               New Article
             </Button>
 
