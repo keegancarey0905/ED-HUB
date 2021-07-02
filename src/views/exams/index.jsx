@@ -98,7 +98,7 @@ const ExamItem = ({ exam, disabled }) => {
         </Link>
       </Menu.Item>
       <Menu.Item>
-        <Link to={`/app/course/${courseId}/exam/${exam.id}/submissions`}>
+        <Link to={`/app/course/${courseId}/assessment/${exam.id}/submissions`}>
           All Submissions
         </Link>
       </Menu.Item>
